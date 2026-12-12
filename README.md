@@ -25,7 +25,8 @@ While saving data to plain `.txt` files keeps it after exit, text files have maj
 
 ### Step 1: Set Up the Package Folder
 1. Open `C:\Program Files` and create a new folder named `SQLite3.55`.
-2. Move (cut and paste) the `Cpp-3.3.3SQLite3.55Package` folder into `C:\Program Files\SQLite3.55`. Rename `Cpp-3.3.3SQLite3.55Package` to `CppSQLite3.55Package`.
+2. Extract the package.
+3. Move (cut and paste) the `Cpp-3.3.3SQLite3.55Package-main` folder into `C:\Program Files\SQLite3.55`. Rename `Cpp-3.3.3SQLite3.55Package-main` to `CppSQLite3.55Package`.
 
 ### Step 2: Prepare Your Project Directory
 1. Go to `C:\Program Files\SQLite3.55\CppSQLite3.55Package\One-Click Build` and copy **`build.bat`** into your project folder.
